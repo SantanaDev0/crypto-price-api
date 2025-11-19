@@ -25,7 +25,7 @@ API REST para consultar preços de criptomoedas em tempo real usando a API públ
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/crypto-price-api.git
+git clone https://github.com/SantanaDev0/crypto-price-api.git
 
 # Entre no diretório
 cd crypto-price-api
